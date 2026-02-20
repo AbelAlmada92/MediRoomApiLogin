@@ -6,10 +6,10 @@ namespace Api_Login.Services
     {
         public Task<string> SubirArchivo(Stream archivo, string nombre)
         {
-            string correo = "";
-            string clave = "";
-            string ruta = "";
-            string api_key = "";
+            string correo? = "";
+            string clave? = "";
+            string ruta ?= "";
+            string api_key? = "";
         }
     }
 }
